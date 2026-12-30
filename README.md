@@ -23,10 +23,10 @@
 
 ## 直接下载（免翻墙）
 
-- https://ghproxy.net/https://raw.githubusercontent.com/Wa1n28/WainEC/main/WainEC.apk
-- https://ghproxy.net/https://raw.githubusercontent.com/Wa1n28/WainEC/main/WainECC.apk
-- https://ghproxy.net/https://raw.githubusercontent.com/Wa1n28/WainEC/main/YLB.apk
-- https://ghproxy.net/https://raw.githubusercontent.com/Wa1n28/WainEC/main/CPB.apk
-- https://ghproxy.net/https://raw.githubusercontent.com/Wa1n28/WainEC/main/DT.apk
+- https://gh-proxy.com/https://raw.githubusercontent.com/Wa1n28/WainEC/main/WainEC.apk
+- https://gh-proxy.com/https://raw.githubusercontent.com/Wa1n28/WainEC/main/WainECC.apk
+- https://gh-proxy.com/https://raw.githubusercontent.com/Wa1n28/WainEC/main/YLB.apk
+- https://gh-proxy.com/https://raw.githubusercontent.com/Wa1n28/WainEC/main/CPB.apk
+- https://gh-proxy.com/https://raw.githubusercontent.com/Wa1n28/WainEC/main/DT.apk
 
 原始直链 `https://raw.githubusercontent.com/Wa1n28/WainEC/main/...` 国内需代理，上面镜像已实测可直连。
