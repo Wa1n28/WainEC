@@ -6,8 +6,8 @@
 
 | 文件 | 名称 | 版本 | 安装位置 |
 |---|---|---|---|
-| `WainEC.apk` | WainEC 车机端 | 1.5.59-wain (13999) | 车机 / 通话手机 |
-| `WainECC.apk` | WainEC 连接器（手机端） | 1.1.12 (1212) | 接单手机 |
+| `WainEC.apk` | WainEC 车机端 | 1.5.76-wain (15016) | 车机 / 通话手机 |
+| `WainECC.apk` | WainEC 连接器（手机端） | 1.1.15 (1215) | 接单手机 |
 | `YLB.apk` | 元萝卜容器 | 1.0.13 (14) | 接单手机 |
 | `CPB.apk` | CP 黑屏插件 | 1.1.0 (10) | 接单手机 |
 | `DT.apk` | 拨号测试（可选） | 1.0.10 (110) | 接单手机 |
@@ -21,10 +21,12 @@
 - 拨号分「不接手」（仅把拨号器挪回主屏）与「接手」（抓号、复制、0 秒呼出记录）两条链路，可在车机端设置。
 - 同一分身被顶成浮动窗后，要操作它请直接点浮动窗占回槽位，不要在主屏再点同名快捷方式。
 
-## 直接下载
+## 直接下载（免翻墙）
 
-- https://raw.githubusercontent.com/Wa1n28/WainEC/main/WainEC.apk
-- https://raw.githubusercontent.com/Wa1n28/WainEC/main/WainECC.apk
-- https://raw.githubusercontent.com/Wa1n28/WainEC/main/YLB.apk
-- https://raw.githubusercontent.com/Wa1n28/WainEC/main/CPB.apk
-- https://raw.githubusercontent.com/Wa1n28/WainEC/main/DT.apk
+- https://ghproxy.net/https://raw.githubusercontent.com/Wa1n28/WainEC/main/WainEC.apk
+- https://ghproxy.net/https://raw.githubusercontent.com/Wa1n28/WainEC/main/WainECC.apk
+- https://ghproxy.net/https://raw.githubusercontent.com/Wa1n28/WainEC/main/YLB.apk
+- https://ghproxy.net/https://raw.githubusercontent.com/Wa1n28/WainEC/main/CPB.apk
+- https://ghproxy.net/https://raw.githubusercontent.com/Wa1n28/WainEC/main/DT.apk
+
+原始直链 `https://raw.githubusercontent.com/Wa1n28/WainEC/main/...` 国内需代理，上面镜像已实测可直连。
