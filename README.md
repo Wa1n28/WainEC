@@ -1,6 +1,6 @@
 # WainEC 车机端流转接单
 
-配对即用、少装 APP：接单手机与车机/通话手机通过 WainEC 流转，平台在元萝卜容器中运行，配合 CP 黑屏插件解决 FLAG_SECURE 黑屏。
+配对即用、少装 APP：接单手机与车机/通话手机通过 WainEC 流转，平台在元萝卜容器中运行，由 ECC 内置黑屏插件解决 FLAG_SECURE 黑屏。
 
 ## 安装包说明
 
@@ -8,8 +8,6 @@
 |---|---|---|---|
 | `WainEC.apk` | WainEC 车机端 | 1.5.81-wain (15021) | 车机 / 通话手机 |
 | `WainECC.apk` | WainEC 连接器（手机端，内置元萝卜 + 兼 CP 黑屏插件 + 图库） | 1.1.23 (1223) | 接单手机 |
-| `YLB.apk` | 元萝卜容器（旧版，已整合进 ECC，无需单独安装） | 1.0.13 (14) | — |
-| `CPB.apk` | CP 黑屏插件（旧版，已并入 ECC） | 1.1.0 (10) | — |
 | `DT.apk` | 拨号测试（可选） | 1.0.10 (110) | 接单手机 |
 
 手机端只需装 `WainECC.apk` 一个：元萝卜已内置（桌面不显示图标，从 ECC 首页「元萝卜」行安装/启动/关闭；长按「元萝卜」行可覆盖重装/更新，保留容器内已克隆应用），CP 黑屏插件已并入 ECC。内置元萝卜为 1.0.13w（去桌面入口 + 修复改包后 6 秒被杀）。ECC 同时作为黑屏插件（原 CPB）：装进元萝卜克隆后自动注入被克隆 App，去掉 FLAG_SECURE 防录屏（拨号测试「SECURE 屏测试」不再黑屏）。
@@ -31,8 +29,6 @@ ECC 首页「图库」只管理 `/sdcard/DCIM/WainEC` 的 EC 截图：固定 4 �
 
 - https://gh-proxy.com/https://raw.githubusercontent.com/Wa1n28/WainEC/main/WainEC.apk
 - https://gh-proxy.com/https://raw.githubusercontent.com/Wa1n28/WainEC/main/WainECC.apk
-- https://gh-proxy.com/https://raw.githubusercontent.com/Wa1n28/WainEC/main/YLB.apk
-- https://gh-proxy.com/https://raw.githubusercontent.com/Wa1n28/WainEC/main/CPB.apk
 - https://gh-proxy.com/https://raw.githubusercontent.com/Wa1n28/WainEC/main/DT.apk
 
 原始直链 `https://raw.githubusercontent.com/Wa1n28/WainEC/main/...` 国内需代理，上面镜像已实测可直连。
